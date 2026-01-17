@@ -1,0 +1,33 @@
+<html>
+<head>
+	<title>Index Page</title>
+</head>
+<body>
+	<h3>Actors</h3>
+	<a href="/add_Order_Item">ADD</a>
+      <br>
+      <table style="border-spacing: 30px;">
+         <thead style="padding:15px">
+            <th>Order Item ID</th>
+            <th>Order ID</th>
+            <th>Product ID</th>
+            <th>Quantity</th>
+			   <th>Unit Price</th>
+			   <th>Subtotal</th>
+            <th>#</th>
+         </thead>
+         {% for data in Order_Item %}
+         <tbody style="padding-right:15px">
+            <td>{{data.Order_Item_ID}}</td>
+            <td>{{data.Order_ID}}</td>
+            <td>{{data.Product_ID}}</td>
+			   <td>{{data.Quantity}}</td>
+            <td>{{data.Unit_Price}}</td>
+			   <td>{{data.Subtotal}}</td>
+            <td><a href="/delete_Order_Item/{{data.Order_Item_id}}" type="button">Delete</a></td>
+         </tbody>
+         {% endfor%}
+      </table>
+	<a href="/" type="button">Return</a>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<html>
+<head>
+	<title>Index Page</title>
+</head>
+<body>
+	<h3>Supplier</h3>
+	<a href="/add_Supplier">ADD</a>
+      <br>
+      <table style="border-spacing: 30px;">
+         <thead style="padding:15px">
+            <th>Supplier ID</th>
+            <th>Supplier Name</th>
+            <th>Last Update</th>
+            <th>#</th>
+         </thead>
+         {% for data in Supplier %}
+         <tbody style="padding-right:15px">
+            <td>{{data.Supplier_ID}}</td>
+            <td>{{data.Supplier_Name}}</td>
+            <td>{{data.last_update}}</td>
+            <td><a href="/delete_Supplier/{{data.actor_id}}" type="button">Delete</a></td>
+         </tbody>
+         {% endfor%}
+      </table>
+	<a href="/" type="button">Return</a>
+</body>
+</html>

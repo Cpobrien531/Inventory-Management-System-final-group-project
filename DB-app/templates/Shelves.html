@@ -1,0 +1,28 @@
+<html>
+<head>
+	<title>Shelves</title>
+</head>
+<body>
+	<h3>Shelves</h3>
+	<a href="/add_Shelf">ADD</a>
+      <br>
+      <table style="border-spacing: 30px;">
+         <thead style="padding:15px">
+            <th>Shelf ID</th>
+            <th>Bin Number</th>
+            <th>Shelf Number</th>
+            <th>Aisle Number</th>
+         </thead>
+         {% for data in Shelf %}
+         <tbody style="padding-right:15px">
+            <td>{{data.Shelf_ID}}</td>
+            <td>{{data.Bin_num}}</td>
+            <td>{{data.Shelf_num}}</td>
+            <td>{{data.Aisle_num}}</td>
+            <td><a href="/delete_Shelf/{{data.actor_id}}" type="button">Delete</a></td>
+         </tbody>
+         {% endfor%}
+      </table>
+	<a href="/" type="button">Return</a>
+</body>
+</html>

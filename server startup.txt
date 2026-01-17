@@ -1,0 +1,26 @@
+------first time set up------
+
+turn on SQL server and add create tables file
+
+create .env file and add server password (Password=Yourpassword)
+
+cd into DB-app
+
+python -m venv venv
+
+venv\Scripts\activate
+
+pip install -r requirements.txt
+
+pip install marshmallow==3.19.0
+
+python -m flask run --port=8001
+
+
+------accessing after set up------
+
+cd into DB-app
+
+venv\Scripts\activate
+
+python -m flask run --port=8001

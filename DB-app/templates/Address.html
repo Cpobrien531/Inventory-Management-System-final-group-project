@@ -1,0 +1,30 @@
+<html>
+<head>
+	<title>Index Page</title>
+</head>
+<body>
+	<h3>Addresses</h3>
+	<a href="/add_Address">ADD</a>
+      <br>
+      <table style="border-spacing: 30px;">
+         <thead style="padding:15px">
+            <th>Address ID</th>
+            <th>Street</th>
+            <th>City</th>
+            <th>State</th>
+            <th>Zip Code</th>
+         </thead>
+         {% for data in Address %}
+         <tbody style="padding-right:15px">
+			<td>{{data.Address_ID}}</td>
+            <td>{{data.Street}}</td>
+            <td>{{data.City}}</td>
+            <td>{{data.State}}</td>
+            <td>{{data.Zip_Code}}</td>
+            <td><a href="/delete_Address/{{data.Address_ID}}" type="button">Delete</a></td>
+         </tbody>
+         {% endfor%}
+      </table>
+	<a href="/" type="button">Return</a>
+</body>
+</html>

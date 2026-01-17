@@ -1,0 +1,24 @@
+<html>
+<head>
+	<title>Index Page</title>
+</head>
+<body>
+	<h3>Image</h3>
+	<a href="/add_Image">ADD</a>
+      <br>
+      <table style="border-spacing: 30px;">
+         <thead style="padding:15px">
+            <th>Image ID</th>
+            <th>Image Link</th>
+         </thead>
+         {% for data in actors %}
+         <tbody style="padding-right:15px">
+            <td>{{data.Image_ID}}</td>
+            <td>{{data.ImageLink}}</td>
+            <td><a href="/delete_Image/{{data.Image_id}}" type="button">Delete</a></td>
+         </tbody>
+         {% endfor%}
+      </table>
+	<a href="/" type="button">Return</a>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<html>
+<head>
+	<title>Index Page</title>
+</head>
+<body>
+	<h3>Order</h3>
+	<a href="/add_Order">ADD</a>
+      <br>
+      <table style="border-spacing: 30px;">
+         <thead style="padding:15px">
+            <th>Tracking Number</th>
+            <th>Packagen Status</th>
+			   <th>Total</th>
+            <th>#</th>
+         </thead>
+         {% for data in Order %}
+         <tbody style="padding-right:15px">
+			<td>{{data.Tracking_Number}}</td>
+			<td>{{data.Package_Status}}</td>
+			<td>{{data.Total}}</td>
+            <td><a href="/delete_Order/{{data.Order_id}}" type="button">Delete</a></td>
+         </tbody>
+         {% endfor%}
+      </table>
+	<a href="/" type="button">Return</a>
+</body>
+</html>

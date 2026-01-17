@@ -1,0 +1,26 @@
+<html>
+<head>
+	<title>Index Page</title>
+</head>
+<body>
+	<h3>Warehouse</h3>
+	<a href="/add_Warehouse">ADD</a>
+      <br>
+      <table style="border-spacing: 30px;">
+         <thead style="padding:15px">
+            <th>Warehouse ID</th>
+            <th>Warehouse Name</th>
+			   <th>Address ID</th>
+         </thead>
+         {% for data in Warehouse %}
+         <tbody style="padding-right:15px">
+            <td>{{data.Warehouse_ID}}</td>
+            <td>{{data.Warehouse_Name}}</td>
+			<td>{{data.Address_ID}}</th>
+            <td><a href="/delete_Warehouse/{{data.Warehouse_ID}}" type="button">Delete</a></td>
+         </tbody>
+         {% endfor%}
+      </table>
+	<a href="/" type="button">Return</a>
+</body>
+</html>

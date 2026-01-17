@@ -1,0 +1,28 @@
+<html>
+<head>
+	<title>Index Page</title>
+</head>
+<body>
+	<h3>Customers</h3>
+	<a href="/add_Customer">ADD</a>
+      <br>
+      <table style="border-spacing: 30px;">
+         <thead style="padding:15px">
+            <th>Customer ID</th>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>Address ID</th>
+         </thead>
+         {% for data in Customers %}
+         <tbody style="padding-right:15px">
+            <td>{{data.Customer_ID}}</td>
+            <td>{{data.Customer_Firstname}}</td>
+            <td>{{data.Customer_Lastname}}</td>
+            <td>{{data.Address_ID}}</td>
+            <td><a href="/delete_Customer/{{data.Customer_ID}}" type="button">Delete</a></td>
+         </tbody>
+         {% endfor%}
+      </table>
+	<a href="/" type="button">Return</a>
+</body>
+</html>
